@@ -1,0 +1,182 @@
+.project-detail-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #3a3a3a;
+}
+
+.project-title-section {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.project-icon {
+  font-size: 3rem;
+}
+
+.project-header h1 {
+  font-size: 2rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.project-header p {
+  color: #999;
+  margin: 0;
+}
+
+.tasks-section {
+  margin-top: 2rem;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.section-header h2 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 1px solid #646cff;
+  color: #646cff;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: #646cff;
+  color: white;
+}
+
+.quick-add {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background-color: #2a2a2a;
+  border-radius: 8px;
+}
+
+.quick-add input {
+  flex: 1;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #2a2a2a;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  transition: border-color 0.2s;
+}
+
+.task-item:hover {
+  border-color: #646cff;
+}
+
+.task-item.completed {
+  opacity: 0.6;
+}
+
+.task-item.completed .task-title {
+  text-decoration: line-through;
+}
+
+.task-item input[type='checkbox'] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.task-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.task-title {
+  font-weight: 500;
+}
+
+.task-description {
+  font-size: 0.875rem;
+  color: #999;
+}
+
+.task-status {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  text-transform: capitalize;
+}
+
+.status-todo {
+  background-color: #374151;
+  color: #d1d5db;
+}
+
+.status-in_progress {
+  background-color: #1e40af;
+  color: #dbeafe;
+}
+
+.status-blocked {
+  background-color: #991b1b;
+  color: #fee2e2;
+}
+
+.status-completed {
+  background-color: #065f46;
+  color: #d1fae5;
+}
+
+.status-cancelled {
+  background-color: #6b7280;
+  color: #e5e7eb;
+}
+
+@media (prefers-color-scheme: light) {
+  .project-header {
+    border-bottom-color: #e0e0e0;
+  }
+
+  .project-header p {
+    color: #666;
+  }
+
+  .quick-add,
+  .task-item {
+    background-color: white;
+    border-color: #e0e0e0;
+  }
+
+  .task-description {
+    color: #666;
+  }
+}
